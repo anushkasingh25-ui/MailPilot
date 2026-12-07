@@ -109,3 +109,31 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.startup-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.startup-card {
+  padding: 20px;
+  border: 1px solid #e5e1eb;
+  border-radius: 12px;
+  background: white;
+}
+
+.startup-card p {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.startup-card a {
+  color: #7544c8;
+  text-decoration: none;
+}
+
+.startup-card a:hover {
+  text-decoration: underline;
+}

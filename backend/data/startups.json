@@ -1,0 +1,47 @@
+[
+  {
+    "companyName": "Razorpay",
+    "website": "https://razorpay.com",
+    "industry": "FinTech",
+    "location": "India",
+    "founderName": "Shashank Kumar, Harshil Mathur",
+    "founderEmail": "",
+    "source": "https://z47.com/"
+  },
+  {
+    "companyName": "Postman",
+    "website": "https://www.postman.com",
+    "industry": "SaaS / Developer Tools",
+    "location": "India",
+    "founderName": "Abhinav Asthana, Ankit Sobti, Abhijit Kane",
+    "founderEmail": "",
+    "source": "https://echai.ventures/bengaluru/communities"
+  },
+  {
+    "companyName": "Sarvam AI",
+    "website": "https://www.sarvam.ai",
+    "industry": "Artificial Intelligence",
+    "location": "India",
+    "founderName": "Vivek Raghavan, Pratyush Kumar",
+    "founderEmail": "",
+    "source": "https://echai.ventures/bengaluru/communities"
+  },
+  {
+    "companyName": "MoEngage",
+    "website": "https://www.moengage.com",
+    "industry": "Software / Marketing Technology",
+    "location": "India",
+    "founderName": "Ravi Dodda, Yashwant Kumar",
+    "founderEmail": "",
+    "source": "https://z47.com/"
+  },
+  {
+    "companyName": "Infinity",
+    "website": "https://www.infinityapp.in",
+    "industry": "FinTech",
+    "location": "India",
+    "founderName": "Sourav Choraria, Sidharth Choraria",
+    "founderEmail": "",
+    "source": "https://www.ycombinator.com/companies/infinity"
+  }
+]
